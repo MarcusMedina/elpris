@@ -1,8 +1,9 @@
 {
   "name": "Elpris",
-  "description": "Elpriset just nu och bästa tid att köra disk- och tvättmaskinen. Installerbar app som visar pris per tidsintervall.",
-  "tagline": "Elpriset just nu och bästa tid att köra tvättmaskinen",
+  "description": "Swedish electricity price right now and the best time to run the dishwasher or washing machine. An installable app that shows the price per time interval.",
+  "tagline": "Swedish electricity price right now",
   "languages": [
+    "en",
     "sv"
   ],
   "category": "UtilitiesApplication",
@@ -10,10 +11,11 @@
   "bg": "#ECEFF2",
   "fg": "#13202B",
   "keywords": [
+    "electricity price",
+    "spot price",
     "elpris",
-    "spotpris",
-    "elpriset idag",
-    "SE3"
+    "SE3",
+    "Sweden"
   ],
   "url": "https://marcusmedina.github.io/elpris/"
 }

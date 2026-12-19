@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="sv">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -136,35 +136,39 @@ textarea{width:100%;box-sizing:border-box;min-height:96px;resize:vertical;border
 @media (prefers-reduced-motion:no-preference){.num{transition:color .2s}}
 </style>
 <!-- seo:start (managed by pages-seo, edit .seo.json instead) -->
-<title>Elpris · Elpriset just nu och bästa tid att köra tvättmaskinen</title>
-<meta name="description" content="Elpriset just nu och bästa tid att köra disk- och tvättmaskinen. Installerbar app som visar pris per tidsintervall.">
+<title>Elpris · Swedish electricity price right now</title>
+<meta name="description" content="Swedish electricity price right now and the best time to run the dishwasher or washing machine. An installable app that shows the price per time interval.">
 <link rel="canonical" href="https://marcusmedina.github.io/elpris/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="author" content="Marcus Ackre Medina">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Elpris">
-<meta property="og:title" content="Elpris · Elpriset just nu och bästa tid att köra tvättmaskinen">
-<meta property="og:description" content="Elpriset just nu och bästa tid att köra disk- och tvättmaskinen. Installerbar app som visar pris per tidsintervall.">
+<meta property="og:title" content="Elpris · Swedish electricity price right now">
+<meta property="og:description" content="Swedish electricity price right now and the best time to run the dishwasher or washing machine. An installable app that shows the price per time interval.">
 <meta property="og:url" content="https://marcusmedina.github.io/elpris/">
 <meta property="og:image" content="https://marcusmedina.github.io/elpris/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Elpris: Elpriset just nu och bästa tid att köra tvättmaskinen">
-<meta property="og:locale" content="sv_SE">
+<meta property="og:image:alt" content="Elpris: Swedish electricity price right now">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="sv_SE">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Elpris · Elpriset just nu och bästa tid att köra tvättmaskinen">
-<meta name="twitter:description" content="Elpriset just nu och bästa tid att köra disk- och tvättmaskinen. Installerbar app som visar pris per tidsintervall.">
+<meta name="twitter:title" content="Elpris · Swedish electricity price right now">
+<meta name="twitter:description" content="Swedish electricity price right now and the best time to run the dishwasher or washing machine. An installable app that shows the price per time interval.">
 <meta name="twitter:image" content="https://marcusmedina.github.io/elpris/og.png">
-<meta name="twitter:image:alt" content="Elpris: Elpriset just nu och bästa tid att köra tvättmaskinen">
+<meta name="twitter:image:alt" content="Elpris: Swedish electricity price right now">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   "name": "Elpris",
-  "description": "Elpriset just nu och bästa tid att köra disk- och tvättmaskinen. Installerbar app som visar pris per tidsintervall.",
+  "description": "Swedish electricity price right now and the best time to run the dishwasher or washing machine. An installable app that shows the price per time interval.",
   "url": "https://marcusmedina.github.io/elpris/",
   "image": "https://marcusmedina.github.io/elpris/og.png",
-  "inLanguage": "sv",
+  "inLanguage": [
+    "en",
+    "sv"
+  ],
   "isAccessibleForFree": true,
   "author": {
     "@type": "Person",
@@ -183,38 +187,38 @@ textarea{width:100%;box-sizing:border-box;min-height:96px;resize:vertical;border
     "price": "0",
     "priceCurrency": "SEK"
   },
-  "keywords": "elpris, spotpris, elpriset idag, SE3"
+  "keywords": "electricity price, spot price, elpris, SE3, Sweden"
 }
 </script>
 <!-- seo:end -->
 </head>
 <body>
 <!-- seo:noscript -->
-<noscript><div style="max-width:40em;margin:2em auto;padding:0 1em;font:16px/1.5 system-ui,sans-serif"><h1>Elpris</h1><p>Elpriset just nu och bästa tid att köra disk- och tvättmaskinen. Installerbar app som visar pris per tidsintervall.</p><p>Den här sidan behöver JavaScript för att fungera. <a href="https://github.com/MarcusMedina/elpris">Källkod</a>.</p></div></noscript>
+<noscript><div style="max-width:40em;margin:2em auto;padding:0 1em;font:16px/1.5 system-ui,sans-serif"><h1>Elpris</h1><p>Swedish electricity price right now and the best time to run the dishwasher or washing machine. An installable app that shows the price per time interval.</p><p>This page needs JavaScript to run. <a href="https://github.com/MarcusMedina/elpris">Source code</a>.</p></div></noscript>
 <!-- /seo:noscript -->
 
 <main class="wrap">
   <header class="top">
     <h1 class="brand">Elpris</h1>
     <div class="ctl">
-      <label class="sr" for="zone">Elområde</label>
+      <label class="sr" for="zone" data-i18n="zoneLbl">Price area</label>
       <select id="zone">
         <option value="SE1">SE1</option>
         <option value="SE2">SE2</option>
         <option value="SE3">SE3</option>
         <option value="SE4">SE4</option>
       </select>
-      <div class="seg" role="group" aria-label="Moms">
-        <button type="button" data-moms="1" aria-pressed="true">Inkl. moms</button>
-        <button type="button" data-moms="0" aria-pressed="false">Exkl.</button>
+      <div class="seg" role="group" data-i18n-aria="vatAria" aria-label="VAT">
+        <button type="button" data-moms="1" aria-pressed="true" data-i18n="incl">Incl. VAT</button>
+        <button type="button" data-moms="0" aria-pressed="false" data-i18n="excl">Excl.</button>
       </div>
     </div>
   </header>
 
-  <p class="notice" id="exBanner" hidden>Exempelpriser tills riktiga priser har hämtats. Fungerar inte hämtningen kan du klistra in dagens priser under Hämta priser längst ner.</p>
+  <p class="notice" id="exBanner" hidden data-i18n="exBanner">Example prices until real prices have been fetched. If fetching does not work, paste today's prices under Get prices at the bottom.</p>
 
-  <section aria-label="Elpriset just nu">
-    <div class="eyebrow"><span>Just nu</span><span class="tag" id="exTag" hidden>Exempel</span><span id="updAt"></span></div>
+  <section data-i18n-aria="nowAria" aria-label="Electricity price right now">
+    <div class="eyebrow"><span data-i18n="now">Right now</span><span class="tag" id="exTag" hidden data-i18n="exTag">Example</span><span id="updAt"></span></div>
     <div class="price">
       <div class="num" id="priceNum">–</div>
       <div class="unit"><b>kr/kWh</b><span id="unitSub">spotpris inkl. moms</span></div>
@@ -222,22 +226,22 @@ textarea{width:100%;box-sizing:border-box;min-height:96px;resize:vertical;border
     <div class="meta"><span class="pill" id="pill" hidden></span><span id="range"></span></div>
     <p class="cheaper" id="cheaper"></p>
     <div class="stats">
-      <div class="stat"><small>Lägst idag</small><strong id="stLow">–</strong><span id="stLowT"></span></div>
-      <div class="stat"><small>Snitt idag</small><strong id="stAvg">–</strong><span>kr/kWh</span></div>
-      <div class="stat"><small>Högst idag</small><strong id="stHigh">–</strong><span id="stHighT"></span></div>
+      <div class="stat"><small data-i18n="low">Lowest today</small><strong id="stLow">–</strong><span id="stLowT"></span></div>
+      <div class="stat"><small data-i18n="avg">Average today</small><strong id="stAvg">–</strong><span>kr/kWh</span></div>
+      <div class="stat"><small data-i18n="high">Highest today</small><strong id="stHigh">–</strong><span id="stHighT"></span></div>
     </div>
   </section>
 
   <section class="card" aria-labelledby="machineH">
-    <h2 id="machineH">Kör maskinen</h2>
+    <h2 id="machineH" data-i18n="machineH">Run the machine</h2>
     <div class="v-big none" id="vBig">–</div>
     <p class="v-sub" id="vSub"></p>
     <p class="v-save" id="vSave"></p>
     <p class="v-note" id="vNote" hidden></p>
     <div class="opts">
       <div class="row">
-        <span class="lbl">Programtid</span>
-        <div class="seg" role="group" aria-label="Programtid">
+        <span class="lbl" data-i18n="prog">Programme length</span>
+        <div class="seg" role="group" data-i18n-aria="prog" aria-label="Programme length">
           <button type="button" data-dur="60" aria-pressed="false">1 h</button>
           <button type="button" data-dur="120" aria-pressed="true">2 h</button>
           <button type="button" data-dur="180" aria-pressed="false">3 h</button>
@@ -245,8 +249,8 @@ textarea{width:100%;box-sizing:border-box;min-height:96px;resize:vertical;border
         </div>
       </div>
       <div class="row">
-        <span class="lbl">Vänta max</span>
-        <div class="seg" role="group" aria-label="Längsta väntetid">
+        <span class="lbl" data-i18n="waitMax">Wait at most</span>
+        <div class="seg" role="group" data-i18n-aria="waitAria" aria-label="Longest wait">
           <button type="button" data-wait="180" aria-pressed="false">3 h</button>
           <button type="button" data-wait="360" aria-pressed="false">6 h</button>
           <button type="button" data-wait="720" aria-pressed="true">12 h</button>
@@ -254,59 +258,60 @@ textarea{width:100%;box-sizing:border-box;min-height:96px;resize:vertical;border
         </div>
       </div>
       <div class="row">
-        <label class="lbl" for="kwh">Förbrukning per körning, kWh</label>
+        <label class="lbl" for="kwh" data-i18n="kwhLbl">Consumption per run, kWh</label>
         <input id="kwh" type="number" inputmode="decimal" min="0.1" max="20" step="0.1" value="1">
       </div>
     </div>
   </section>
 
   <section class="card" aria-labelledby="chartH">
-    <h2 id="chartH">Priser framåt</h2>
+    <h2 id="chartH" data-i18n="chartH">Prices ahead</h2>
     <div class="readout">
       <div><div class="r-time" id="rTime">–</div><div class="r-day" id="rDay"></div></div>
       <div style="display:grid;gap:6px;justify-items:end">
         <div class="r-val" id="rVal">–<small> kr/kWh</small></div>
-        <button type="button" class="reset" id="rReset" hidden>Visa nu</button>
+        <button type="button" class="reset" id="rReset" hidden data-i18n="showNow">Show now</button>
       </div>
     </div>
     <div id="chartWrap">
-      <svg id="chart" role="img" aria-label="Elpris per tidsintervall" viewBox="0 0 320 210">
+      <svg id="chart" role="img" aria-label="Electricity price per time interval" viewBox="0 0 320 210">
         <g id="bandG"></g><g id="gridG"></g><g id="barsG"></g><g id="nowG"></g>
         <rect id="selR" class="selr" x="0" y="0" width="0" height="0" visibility="hidden"></rect>
       </svg>
     </div>
     <div class="legend">
-      <span class="key"><span class="sw good"></span>Billigt</span>
-      <span class="key"><span class="sw mid"></span>Normalt</span>
-      <span class="key"><span class="sw bad"></span>Dyrt</span>
-      <span class="key"><span class="sw now"></span>Nu</span>
-      <span class="key" id="keyBand" hidden><span class="sw band"></span>Bästa körning</span>
+      <span class="key"><span class="sw good"></span><span data-i18n="cheap">Cheap</span></span>
+      <span class="key"><span class="sw mid"></span><span data-i18n="normal">Normal</span></span>
+      <span class="key"><span class="sw bad"></span><span data-i18n="dear">Expensive</span></span>
+      <span class="key"><span class="sw now"></span><span data-i18n="nowKey">Now</span></span>
+      <span class="key" id="keyBand" hidden><span class="sw band"></span><span data-i18n="bestRun">Best run</span></span>
     </div>
-    <p class="foot" style="margin-top:8px">Tryck eller dra över diagrammet för att se pris per tidsintervall.</p>
+    <p class="foot" style="margin-top:8px" data-i18n="chartHint">Tap or drag across the chart to see the price per time interval.</p>
   </section>
 
   <details class="data" id="dataBox">
-    <summary><span>Hämta priser</span><span id="dataStatus"></span></summary>
+    <summary><span data-i18n="fetchH">Get prices</span><span id="dataStatus"></span></summary>
     <div class="data-body">
-      <p>Priserna hämtas automatiskt från elprisetjustnu.se när sidan öppnas och sedan högst var 10:e minut. Om hämtningen misslyckas kan du lägga in dem för hand:</p>
+      <p data-i18n="fetchP">The prices are fetched automatically from elprisetjustnu.se when the page opens and then at most every 10 minutes. If fetching fails, you can enter them by hand:</p>
       <ol>
-        <li>Öppna filen för idag: <span class="links"><a id="linkToday" href="#" target="_blank" rel="noopener">idag</a></span></li>
-        <li>Markera all text och kopiera. Morgondagens fil (<span class="links"><a id="linkTomorrow" href="#" target="_blank" rel="noopener">imorgon</a></span>) finns först cirka 13:00, och går att klistra in efter idag.</li>
-        <li>Klistra in här. Sidan läser in den direkt och sparar den i webbläsaren.</li>
+        <li data-i18n-html="step1">Open the file for today: <span class="links"><a id="linkToday" href="#" target="_blank" rel="noopener">today</a></span></li>
+        <li data-i18n-html="step2">Select all the text and copy it. Tomorrow's file (<span class="links"><a id="linkTomorrow" href="#" target="_blank" rel="noopener">tomorrow</a></span>) is only available around 13:00, and can be pasted after today's.</li>
+        <li data-i18n="step3">Paste here. The page reads it straight away and saves it in the browser.</li>
       </ol>
-      <label class="sr" for="paste">Klistra in JSON från elprisetjustnu.se</label>
+      <label class="sr" for="paste" data-i18n="pasteLbl">Paste JSON from elprisetjustnu.se</label>
       <textarea id="paste" placeholder='[{"SEK_per_kWh":0.52,"time_start":"2026-11-08T11:00:00+01:00", ...}]' spellcheck="false" autocomplete="off"></textarea>
       <p id="pasteMsg" role="status"></p>
-      <div><button type="button" class="reset" id="clearBtn">Rensa sparad data för valt elområde</button></div>
+      <div><button type="button" class="reset" id="clearBtn" data-i18n="clearBtn">Clear saved data for the selected price area</button></div>
     </div>
   </details>
 
-  <p class="foot">Spotpris från Nord Pool via elprisetjustnu.se. Nätavgift, energiskatt och elbolagets påslag ingår inte.</p>
+  <p class="foot" data-i18n="foot">Spot price from Nord Pool via elprisetjustnu.se. Grid fees, energy tax and the supplier's mark-up are not included.</p>
 
-  <nav class="footlinks" aria-label="Länkar">
-    <button type="button" class="flink" id="shareBtn">Dela sidan</button>
+  <nav class="footlinks" data-i18n-aria="linksAria" aria-label="Links">
+    <button type="button" class="flink" id="shareBtn" data-i18n="share">Share this page</button>
     <a class="flink" href="https://github.com/MarcusMedina/elpris" target="_blank" rel="noopener">GitHub</a>
-    <a class="flink" style="min-height:44px" href="https://ko-fi.com/marcusmedina" target="_blank" rel="noopener">☕ Bjud på en kaffe</a>
+    <a class="flink" style="min-height:44px" href="https://ko-fi.com/marcusmedina" target="_blank" rel="noopener" data-i18n="coffee">☕ Buy me a coffee</a>
+    <button type="button" class="flink" id="lang" lang="sv" style="min-height:44px">Svenska</button>
   </nav>
   <p class="foot" id="footMsg" role="status" hidden></p>
 </main>
@@ -363,13 +368,37 @@ var state={zone:'SE3',moms:true,dur:120,wait:720,kwh:1,store:{SE1:[],SE2:[],SE3:
 var view=null;
 function $(id){return document.getElementById(id)}
 
-var fTime=new Intl.DateTimeFormat('sv-SE',{timeZone:TZ,hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+/* Language: English by default, Swedish on request (?lang=sv or the button; the choice is remembered). */
+var LKEY='elpris-lang';
+var TXT={
+ en:{doc:'Elpris · Swedish electricity prices right now',zoneLbl:'Price area',vatAria:'VAT',incl:'Incl. VAT',excl:'Excl.',exBanner:'Example prices until real prices have been fetched. If fetching does not work, paste today\'s prices under Get prices at the bottom.',nowAria:'Electricity price right now',now:'Right now',exTag:'Example',low:'Lowest today',avg:'Average today',high:'Highest today',machineH:'Run the machine',prog:'Programme length',waitMax:'Wait at most',waitAria:'Longest wait',kwhLbl:'Consumption per run, kWh',chartH:'Prices ahead',showNow:'Show now',cheap:'Cheap',normal:'Normal',dear:'Expensive',nowKey:'Now',bestRun:'Best run',chartHint:'Tap or drag across the chart to see the price per time interval.',fetchH:'Get prices',fetchP:'The prices are fetched automatically from elprisetjustnu.se when the page opens and then at most every 10 minutes. If fetching fails, you can enter them by hand:',
+  step1:'Open the file for today: <span class="links"><a id="linkToday" href="#" target="_blank" rel="noopener"></a></span>',step2:'Select all the text and copy it. Tomorrow\'s file (<span class="links"><a id="linkTomorrow" href="#" target="_blank" rel="noopener"></a></span>) is only available around 13:00, and can be pasted after today\'s.',step3:'Paste here. The page reads it straight away and saves it in the browser.',pasteLbl:'Paste JSON from elprisetjustnu.se',clearBtn:'Clear saved data for the selected price area',foot:'Spot price from Nord Pool via elprisetjustnu.se. Grid fees, energy tax and the supplier\'s mark-up are not included.',linksAria:'Links',share:'Share this page',coffee:'☕ Buy me a coffee',
+  today:'Today',tomorrow:'Tomorrow',yesterday:'Yesterday',err1:'That is not valid JSON. Open the link, select all the text and copy it.',err2:'Found no list of prices. Check that the text comes from elprisetjustnu.se.',err3:'Found no prices in the text. Check that the text comes from elprisetjustnu.se.',apiNone:'The API had no prices for today yet.',apiFail:'Could not fetch automatically (the network or the API blocked the request). Paste manually below.',
+  unitIncl:'spot price incl. VAT',unitExcl:'spot price excl. VAT',exData:'Example data',updData:function(t){return 'Updated '+t+' · data'},data:'Data',through:' up to ',updAt:'· updated ',at:'at ',cheaperIn:function(d,t,p){return 'Cheaper in '+d+' (at '+t+'): '+p+' kr'},noCheaper:'Nothing cheaper than now in the price data ahead.',noNow:'No price data for right now',getToday:'Get today\'s prices under Get prices at the bottom.',
+  noData:'No price data',tooShort:function(d){return 'The prices are not enough for a '+d+' run from now.'},wait:function(d){return 'Wait '+d},waitSub:function(a,b,p,q){return 'Start at '+a+', done at '+b+'. Average price '+p+' kr instead of '+q+' kr if you run now.'},saveTxt:function(pct,kr){return 'You save '+(pct!==null?pct+' % ':'')+'(about '+kr+' kr per run)'},goNow:'Run now',goSub:function(p,d,w){return 'Average price '+p+' kr for '+d+'. Nothing within '+w+' is at least 5 % cheaper.'},shortNote:function(e){return 'Price data only goes to '+e+', so the comparison does not apply any further ahead. Tomorrow\'s prices are released around 13:00.'},
+  chartAria:function(a,b){return 'Electricity price per time interval, from '+a+' to '+b+' kr per kWh'},justNow:' · right now',nowLbl:'now',cleared:function(z){return 'Saved data for '+z+' is cleared.'},shareText:'Electricity price right now and the best time to run the machine',copied:'Link copied.',other:'Svenska',otherLang:'sv',locale:'en-GB'},
+ sv:{doc:'Elpris · Elpriset just nu',zoneLbl:'Elområde',vatAria:'Moms',incl:'Inkl. moms',excl:'Exkl.',exBanner:'Exempelpriser tills riktiga priser har hämtats. Fungerar inte hämtningen kan du klistra in dagens priser under Hämta priser längst ner.',nowAria:'Elpriset just nu',now:'Just nu',exTag:'Exempel',low:'Lägst idag',avg:'Snitt idag',high:'Högst idag',machineH:'Kör maskinen',prog:'Programtid',waitMax:'Vänta max',waitAria:'Längsta väntetid',kwhLbl:'Förbrukning per körning, kWh',chartH:'Priser framåt',showNow:'Visa nu',cheap:'Billigt',normal:'Normalt',dear:'Dyrt',nowKey:'Nu',bestRun:'Bästa körning',chartHint:'Tryck eller dra över diagrammet för att se pris per tidsintervall.',fetchH:'Hämta priser',fetchP:'Priserna hämtas automatiskt från elprisetjustnu.se när sidan öppnas och sedan högst var 10:e minut. Om hämtningen misslyckas kan du lägga in dem för hand:',
+  step1:'Öppna filen för idag: <span class="links"><a id="linkToday" href="#" target="_blank" rel="noopener"></a></span>',step2:'Markera all text och kopiera. Morgondagens fil (<span class="links"><a id="linkTomorrow" href="#" target="_blank" rel="noopener"></a></span>) finns först cirka 13:00, och går att klistra in efter idag.',step3:'Klistra in här. Sidan läser in den direkt och sparar den i webbläsaren.',pasteLbl:'Klistra in JSON från elprisetjustnu.se',clearBtn:'Rensa sparad data för valt elområde',foot:'Spotpris från Nord Pool via elprisetjustnu.se. Nätavgift, energiskatt och elbolagets påslag ingår inte.',linksAria:'Länkar',share:'Dela sidan',coffee:'☕ Bjud på en kaffe',
+  today:'Idag',tomorrow:'Imorgon',yesterday:'Igår',err1:'Det där är inte giltig JSON. Öppna länken, markera all text och kopiera den.',err2:'Hittade ingen lista med priser. Kontrollera att texten kommer från elprisetjustnu.se.',err3:'Hittade inga priser i texten. Kontrollera att texten kommer från elprisetjustnu.se.',apiNone:'API:et hade inga priser för idag ännu.',apiFail:'Kunde inte hämta automatiskt (nätverket eller API:et blockerade anropet). Klistra in manuellt nedan.',
+  unitIncl:'spotpris inkl. moms',unitExcl:'spotpris exkl. moms',exData:'Exempeldata',updData:function(t){return 'Uppdaterad '+t+' · data'},data:'Data',through:' t.o.m. ',updAt:'· uppdaterad ',at:'kl ',cheaperIn:function(d,t,p){return 'Billigare om '+d+' (kl '+t+'): '+p+' kr'},noCheaper:'Inget billigare än nu i prisdatan framåt.',noNow:'Ingen prisdata för just nu',getToday:'Hämta dagens priser under Hämta priser längst ner.',
+  noData:'Saknar prisdata',tooShort:function(d){return 'Priserna räcker inte för en körning på '+d+' från nu.'},wait:function(d){return 'Vänta '+d},waitSub:function(a,b,p,q){return 'Starta kl '+a+', klar kl '+b+'. Snittpris '+p+' kr i stället för '+q+' kr om du kör nu.'},saveTxt:function(pct,kr){return 'Du sparar '+(pct!==null?pct+' % ':'')+'(ca '+kr+' kr per körning)'},goNow:'Kör nu',goSub:function(p,d,w){return 'Snittpris '+p+' kr under '+d+'. Inget inom '+w+' är minst 5 % billigare.'},shortNote:function(e){return 'Prisdata finns bara till kl '+e+', så jämförelsen gäller inte längre fram. Morgondagens priser släpps cirka 13:00.'},
+  chartAria:function(a,b){return 'Elpris per tidsintervall, från '+a+' till '+b+' kr per kWh'},justNow:' · just nu',nowLbl:'nu',cleared:function(z){return 'Sparad data för '+z+' är rensad.'},shareText:'Elpriset just nu och bästa tid att köra maskinen',copied:'Länken är kopierad.',other:'English',otherLang:'en',locale:'sv-SE'}
+};
+var lang='en';
+try{var q=new URLSearchParams(location.search).get('lang'),sv0=localStorage.getItem(LKEY);lang=(q==='sv'||q==='en')?q:(sv0==='sv'||sv0==='en')?sv0:'en'}catch(e){lang='en'}
+function tr(k){return TXT[lang][k]}
+var fTime,fDate,nf0,nf1,nf2,nfAx;
 var fParts=new Intl.DateTimeFormat('en-GB',{timeZone:TZ,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
-var fDate=new Intl.DateTimeFormat('sv-SE',{timeZone:TZ,weekday:'short',day:'numeric',month:'short'});
-var nf0=new Intl.NumberFormat('sv-SE',{maximumFractionDigits:0});
-var nf1=new Intl.NumberFormat('sv-SE',{minimumFractionDigits:1,maximumFractionDigits:1});
-var nf2=new Intl.NumberFormat('sv-SE',{minimumFractionDigits:2,maximumFractionDigits:2});
-var nfAx=new Intl.NumberFormat('sv-SE',{minimumFractionDigits:1,maximumFractionDigits:2});
+function setLocale(){
+  var L=tr('locale');
+  fTime=new Intl.DateTimeFormat(L,{timeZone:TZ,hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+  fDate=new Intl.DateTimeFormat(L,{timeZone:TZ,weekday:'short',day:'numeric',month:'short'});
+  nf0=new Intl.NumberFormat(L,{maximumFractionDigits:0});
+  nf1=new Intl.NumberFormat(L,{minimumFractionDigits:1,maximumFractionDigits:1});
+  nf2=new Intl.NumberFormat(L,{minimumFractionDigits:2,maximumFractionDigits:2});
+  nfAx=new Intl.NumberFormat(L,{minimumFractionDigits:1,maximumFractionDigits:2});
+}
+setLocale();
 
 function tm(ms){return fTime.format(new Date(ms))}
 function sp(ms){
@@ -380,9 +409,9 @@ function sp(ms){
 function dayKey(ms){var p=sp(ms);return p.y*10000+p.m*100+p.d}
 function dayLabel(ms,now){
   var k=dayKey(ms);
-  if(k===dayKey(now)) return 'Idag';
-  if(k===dayKey(now+86400000)) return 'Imorgon';
-  if(k===dayKey(now-86400000)) return 'Igår';
+  if(k===dayKey(now)) return tr('today');
+  if(k===dayKey(now+86400000)) return tr('tomorrow');
+  if(k===dayKey(now-86400000)) return tr('yesterday');
   return fDate.format(new Date(ms)).replace(/\./g,'');
 }
 function disp(p){return p*100*(state.moms?1.25:1)}
@@ -421,15 +450,15 @@ function save(){
 
 function parsePaste(text){
   var j;
-  try{j=JSON.parse(text.trim())}catch(e){return {err:'Det där är inte giltig JSON. Öppna länken, markera all text och kopiera den.'}}
-  if(!Array.isArray(j)||!j.length) return {err:'Hittade ingen lista med priser. Kontrollera att texten kommer från elprisetjustnu.se.'};
+  try{j=JSON.parse(text.trim())}catch(e){return {err:tr('err1')}}
+  if(!Array.isArray(j)||!j.length) return {err:tr('err2')};
   var out=[];
   j.forEach(function(r){
     if(!r||typeof r!=='object'||typeof r.SEK_per_kWh!=='number') return;
     var s=Date.parse(r.time_start),e=Date.parse(r.time_end);
     if(Number.isFinite(s)&&Number.isFinite(e)&&e>s) out.push({s:s,e:e,p:r.SEK_per_kWh});
   });
-  if(!out.length) return {err:'Hittade inga priser i texten. Kontrollera att texten kommer från elprisetjustnu.se.'};
+  if(!out.length) return {err:tr('err3')};
   out.sort(function(a,b){return a.s-b.s});
   return {entries:out};
 }
@@ -473,11 +502,11 @@ function autoFetch(){
         save();setMsg('',false);render();
         $('dataBox').open=!hasNow();
       }else{
-        setMsg('API:et hade inga priser för idag ännu.',true);
+        setMsg(tr('apiNone'),true);
       }
     });
   }).catch(function(){
-    setMsg('Kunde inte hämta automatiskt (nätverket eller API:et blockerade anropet). Klistra in manuellt nedan.',true);
+    setMsg(tr('apiFail'),true);
     if(!hasNow()) $('dataBox').open=true;
   }).then(function(){fetching=false});
 }
@@ -502,7 +531,7 @@ function tiers(E,now){
   return {lo:v[Math.floor((v.length-1)/3)],hi:v[Math.ceil((v.length-1)*2/3)]};
 }
 function tier(p,t){return p<=t.lo?'good':(p>=t.hi?'bad':'mid')}
-var TIER_TXT={good:'Billigt',mid:'Normalt',bad:'Dyrt'};
+var TIER_KEY={good:'cheap',mid:'normal',bad:'dear'};
 
 function render(){
   var now=Date.now();
@@ -520,7 +549,7 @@ function render(){
   if(document.activeElement!==$('kwh')) $('kwh').value=String(state.kwh).replace(',','.');
   $('exBanner').hidden=!ex;
   $('exTag').hidden=!ex;
-  $('unitSub').textContent=state.moms?'spotpris inkl. moms':'spotpris exkl. moms';
+  $('unitSub').textContent=state.moms?tr('unitIncl'):tr('unitExcl');
   $('linkToday').href=apiUrl(now);
   $('linkToday').textContent=apiUrl(now).replace('https://www.elprisetjustnu.se/api/v1/prices/','');
   $('linkTomorrow').href=apiUrl(now+86400000);
@@ -529,26 +558,26 @@ function render(){
   var last=E[E.length-1];
   var endLbl=tm(last.e)==='00:00'?'24:00':tm(last.e);
   var upd=state.fetched[state.zone];
-  $('dataStatus').textContent=ex?'Exempeldata':((upd?'Uppdaterad '+tm(upd)+' · data':'Data')+' t.o.m. '+dayLabel(last.e-1,now).toLowerCase()+' '+endLbl);
-  $('updAt').textContent=(!ex&&upd)?'· uppdaterad '+tm(upd):'';
+  $('dataStatus').textContent=ex?tr('exData'):((upd?tr('updData')(tm(upd)):tr('data'))+tr('through')+dayLabel(last.e-1,now).toLowerCase()+' '+endLbl);
+  $('updAt').textContent=(!ex&&upd)?tr('updAt')+tm(upd):'';
 
   var pill=$('pill');
   if(cur){
     $('priceNum').textContent=fmtKr(disp(cur.p));
-    $('range').textContent='kl '+tm(cur.s)+'–'+tm(cur.e);
-    var tr=tier(cur.p,t);
-    pill.hidden=false;pill.className='pill '+tr;pill.textContent=TIER_TXT[tr];
+    $('range').textContent=tr('at')+tm(cur.s)+'–'+tm(cur.e);
+    var tcl=tier(cur.p,t);
+    pill.hidden=false;pill.className='pill '+tcl;pill.textContent=tr(TIER_KEY[tcl]);
     var thr=cur.p-Math.max(Math.abs(cur.p)*0.1,0.02);
     var nx=null;
     for(var k=0;k<E.length;k++){if(E[k].s>now&&E[k].p<=thr){nx=E[k];break}}
     $('cheaper').textContent=nx
-      ?('Billigare om '+fmtDur(Math.ceil((nx.s-now)/60000))+' (kl '+tm(nx.s)+'): '+fmtKr(disp(nx.p))+' kr')
-      :'Inget billigare än nu i prisdatan framåt.';
+      ?tr('cheaperIn')(fmtDur(Math.ceil((nx.s-now)/60000)),tm(nx.s),fmtKr(disp(nx.p)))
+      :tr('noCheaper');
   }else{
     $('priceNum').textContent='–';
-    $('range').textContent='Ingen prisdata för just nu';
+    $('range').textContent=tr('noNow');
     pill.hidden=true;
-    $('cheaper').textContent='Hämta dagens priser under Hämta priser längst ner.';
+    $('cheaper').textContent=tr('getToday');
   }
 
   var dk=dayKey(now);
@@ -560,9 +589,9 @@ function render(){
       if(x.p>mx.p) mx=x;
       sum+=x.p*(x.e-x.s);dsum+=x.e-x.s;
     });
-    $('stLow').textContent=fmtKr(disp(mn.p));$('stLowT').textContent='kl '+tm(mn.s);
+    $('stLow').textContent=fmtKr(disp(mn.p));$('stLowT').textContent=tr('at')+tm(mn.s);
     $('stAvg').textContent=fmtKr(disp(sum/dsum));
-    $('stHigh').textContent=fmtKr(disp(mx.p));$('stHighT').textContent='kl '+tm(mx.s);
+    $('stHigh').textContent=fmtKr(disp(mx.p));$('stHighT').textContent=tr('at')+tm(mx.s);
   }else{
     ['stLow','stAvg','stHigh'].forEach(function(id){$(id).textContent='–'});
     $('stLowT').textContent='';$('stHighT').textContent='';
@@ -574,26 +603,26 @@ function render(){
   state.win=null;
   vSave.textContent='';
   if(r.base===null){
-    vBig.className='v-big none';vBig.textContent='Saknar prisdata';
-    vSub.textContent='Priserna räcker inte för en körning på '+fmtDur(state.dur)+' från nu.';
+    vBig.className='v-big none';vBig.textContent=tr('noData');
+    vSub.textContent=tr('tooShort')(fmtDur(state.dur));
   }else{
     var need=Math.max(Math.abs(r.base)*0.05,0.005);
     if(r.best&&r.base-r.best.avg>=need){
       var wmin=Math.ceil((r.best.start-now)/60000);
-      vBig.className='v-big wait';vBig.textContent='Vänta '+fmtDur(wmin);
-      vSub.textContent='Starta kl '+tm(r.best.start)+', klar kl '+tm(r.best.start+durMs)+'. Snittpris '+fmtKr(disp(r.best.avg))+' kr i stället för '+fmtKr(disp(r.base))+' kr om du kör nu.';
+      vBig.className='v-big wait';vBig.textContent=tr('wait')(fmtDur(wmin));
+      vSub.textContent=tr('waitSub')(tm(r.best.start),tm(r.best.start+durMs),fmtKr(disp(r.best.avg)),fmtKr(disp(r.base)));
       var kr=(disp(r.base)-disp(r.best.avg))/100*state.kwh;
       var pct=r.base>0?Math.round((r.base-r.best.avg)/r.base*100):null;
-      vSave.textContent='Du sparar '+(pct!==null?pct+' % ':'')+'(ca '+nf2.format(kr)+' kr per körning)';
+      vSave.textContent=tr('saveTxt')(pct,nf2.format(kr));
       state.win={s:r.best.start,e:r.best.start+durMs};
     }else{
-      vBig.className='v-big go';vBig.textContent='Kör nu';
-      vSub.textContent='Snittpris '+fmtKr(disp(r.base))+' kr under '+fmtDur(state.dur)+'. Inget inom '+fmtDur(state.wait)+' är minst 5 % billigare.';
+      vBig.className='v-big go';vBig.textContent=tr('goNow');
+      vSub.textContent=tr('goSub')(fmtKr(disp(r.base)),fmtDur(state.dur),fmtDur(state.wait));
     }
   }
   var short=last.e<now+waitMs+durMs;
   vNote.hidden=!short;
-  if(short) vNote.textContent='Prisdata finns bara till kl '+endLbl+', så jämförelsen gäller inte längre fram. Morgondagens priser släpps cirka 13:00.';
+  if(short) vNote.textContent=tr('shortNote')(endLbl);
 
   view={E:E,now:now,t:t,cur:cur,ex:ex};
   drawChart();
@@ -658,12 +687,12 @@ function drawChart(){
   var nowG='';
   if(now>=t0&&now<=t1){
     var nx=X(now).toFixed(1),lx=Math.min(Math.max(+nx,ML+8),W-MR-8).toFixed(1);
-    nowG='<line class="nowline" x1="'+nx+'" x2="'+nx+'" y1="'+(MT-3)+'" y2="'+(MT+ph)+'"></line><text class="nowlbl" x="'+lx+'" y="11" text-anchor="middle">nu</text>';
+    nowG='<line class="nowline" x1="'+nx+'" x2="'+nx+'" y1="'+(MT-3)+'" y2="'+(MT+ph)+'"></line><text class="nowlbl" x="'+lx+'" y="11" text-anchor="middle">'+tr('nowLbl')+'</text>';
   }
   $('nowG').innerHTML=nowG;
 
   var mn=Math.min.apply(null,vals),mx=Math.max.apply(null,vals);
-  svg.setAttribute('aria-label','Elpris per tidsintervall, från '+fmtKr(mn)+' till '+fmtKr(mx)+' kr per kWh');
+  svg.setAttribute('aria-label',tr('chartAria')(fmtKr(mn),fmtKr(mx)));
   updateSel();
 }
 
@@ -686,7 +715,7 @@ function updateSel(){
   var val=$('rVal');
   if(show){
     $('rTime').textContent=tm(show.s)+'–'+tm(show.e);
-    $('rDay').textContent=dayLabel(show.s,v.now)+(x?'':' · just nu');
+    $('rDay').textContent=dayLabel(show.s,v.now)+(x?'':tr('justNow'));
     val.className='r-val '+tier(show.p,v.t);
     val.innerHTML=fmtKr(disp(show.p))+'<small> kr/kWh</small>';
   }else{
@@ -720,8 +749,25 @@ function setMsg(text,isErr){
   m.className=isErr?'err':'';
 }
 
+function applyLang(){
+  var t=TXT[lang];
+  document.documentElement.lang=lang;document.title=t.doc;
+  setLocale();
+  document.querySelectorAll('[data-i18n]').forEach(function(el){el.textContent=t[el.getAttribute('data-i18n')]});
+  document.querySelectorAll('[data-i18n-html]').forEach(function(el){el.innerHTML=t[el.getAttribute('data-i18n-html')]});
+  document.querySelectorAll('[data-i18n-aria]').forEach(function(el){el.setAttribute('aria-label',t[el.getAttribute('data-i18n-aria')])});
+  var b=$('lang');b.textContent=t.other;b.lang=t.otherLang;
+  if(view) render();
+}
+
 function init(){
   load();
+  applyLang();
+  $('lang').addEventListener('click',function(){
+    lang=TXT[lang].otherLang;
+    try{localStorage.setItem(LKEY,lang)}catch(e){}
+    applyLang();
+  });
   document.querySelectorAll('[data-moms]').forEach(function(b){
     b.addEventListener('click',function(){state.moms=b.getAttribute('data-moms')==='1';save();render()});
   });
@@ -765,7 +811,7 @@ function init(){
     state.fetched[state.zone]=0;
     state.sel=null;
     save();
-    setMsg('Sparad data för '+state.zone+' är rensad.',false);
+    setMsg(tr('cleared')(state.zone),false);
     render();
   });
   var footTimer=0;
@@ -778,11 +824,11 @@ function init(){
   $('shareBtn').addEventListener('click',function(){
     var url=location.origin+location.pathname.replace(/index\.html$/,'');
     if(navigator.share){
-      navigator.share({title:'Elpris',text:'Elpriset just nu och bästa tid att köra maskinen',url:url}).catch(function(){});
+      navigator.share({title:'Elpris',text:tr('shareText'),url:url}).catch(function(){});
       return;
     }
     if(navigator.clipboard&&navigator.clipboard.writeText){
-      navigator.clipboard.writeText(url).then(function(){footMsg('Länken är kopierad.')},function(){footMsg(url)});
+      navigator.clipboard.writeText(url).then(function(){footMsg(tr('copied'))},function(){footMsg(url)});
     }else{footMsg(url)}
   });
   render();
