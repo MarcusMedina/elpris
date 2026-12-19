@@ -1,0 +1,19 @@
+{
+  "name": "Elpris",
+  "description": "Elpriset just nu och bästa tid att köra disk- och tvättmaskinen. Installerbar app som visar pris per tidsintervall.",
+  "tagline": "Elpriset just nu och bästa tid att köra tvättmaskinen",
+  "languages": [
+    "sv"
+  ],
+  "category": "UtilitiesApplication",
+  "emoji": "⚡",
+  "bg": "#ECEFF2",
+  "fg": "#13202B",
+  "keywords": [
+    "elpris",
+    "spotpris",
+    "elpriset idag",
+    "SE3"
+  ],
+  "url": "https://marcusmedina.github.io/elpris/"
+}
